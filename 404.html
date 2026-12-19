@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги — UFA STAY</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+     <!-- ШАПКА -->
+    <header class="header">
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">UFA STAY</a>
+
+            <nav class="nav" id="nav">
+                <a href="index.html">Главная</a>
+                <a href="rooms.html">Номера</a>
+                <a href="services.html">Услуги</a>
+                <a href="about.html">О гостинице</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+
+            <a href="booking.html" class="header-btn">Бронировать</a>
+
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+    <main class="not-found">
+
+    <span class="error-decoration error-top">404</span>
+
+    <div class="error-content">
+        <h1>404</h1>
+        <h2>Упс!</h2>
+        <p>Страница не нашлась</p>
+        <a href="index.html" class="error-button">На главную</a>
+    </div>
+
+    <span class="error-decoration error-bottom">404</span>
+
+</main>
+    
+    <!-- ФУТЕР -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+                    <h2>UFA STAY</h2>
+                    <p>Комфорт. Удобство. Уфа.</p>
+
+                    <p>Мы в соцсетях</p>
+
+                    <div class="social-icons">
+                        <a href="#">
+                            <img src="images/vk.svg" alt="ВКонтакте">
+                        </a>
+
+                        <a href="#">
+                            <img src="images/telegram.svg" alt="Telegram">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-nav">
+                    <h3>Навигация</h3>
+                    <a href="index.html">Главная</a>
+                    <a href="rooms.html">Номера</a>
+                    <a href="services.html">Услуги</a>
+                    <a href="about.html">О гостинице</a>
+                </div>
+
+                <div class="footer-contacts">
+                    <h3>Контакты</h3>
+                    <p><img src="images/geo.svg" style="width: 20px;" alt="geoposition"> г. Уфа, ул. Ленина, 45</p>
+                    <p><img src="images/Phone1.svg" style="width: 20px;"  alt="phone">+7 (347) 123-45-67</p>
+                    <p><img src="images/Email1.svg" style="width: 20px;"  alt="email"> info@gmail.com</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 UFA STAY. Все права защищены
+            </div>
+
+        </div>
+    </footer>
+
+      <!-- КНОПКА ЧАТА -->
+<button class="chatbot-button" id="chatToggle" aria-label="Чат">
+    <img src="images/text.svg" alt="Чат">
+</button>
+
+<!-- ОКНО ЧАТ-БОТА -->
+<div class="chatbot-window" id="chatWindow">
+    <div class="chatbot-header">
+        <div>
+            <h3>Помощник UFA STAY</h3>
+            <span class="chatbot-status">● Онлайн</span>
+        </div>
+        <div class="chatbot-controls">
+            <button type="button" id="chatMinimize" aria-label="Свернуть">–</button>
+            <button type="button" id="chatClose" aria-label="Закрыть">✕</button>
+        </div>
+    </div>
+
+    <div class="chatbot-body">
+        <div class="chatbot-message">
+            <strong>Здравствуйте!</strong>
+            <p>Я виртуальный помощник UFA STAY. Помогу подобрать номер, узнать об услугах и ответить на вопросы.</p>
+        </div>
+
+        <div class="chatbot-faq">
+            <p class="chatbot-faq-title">Часто спрашивают</p>
+            <button type="button" class="faq-btn">Как подобрать номер?</button>
+            <button type="button" class="faq-btn">Узнать об услугах</button>
+            <button type="button" class="faq-btn">Условия бронирования</button>
+        </div>
+    </div>
+
+    <form class="chatbot-footer" onsubmit="return false;">
+        <input type="text" placeholder="Написать...">
+        <button type="submit" aria-label="Отправить">→</button>
+    </form>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

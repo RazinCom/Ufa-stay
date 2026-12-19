@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Номера — UFA STAY</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">UFA STAY</a>
+
+            <nav class="nav" id="nav">
+                <a href="index.html">Главная</a>
+                <a href="rooms.html">Номера</a>
+                <a href="services.html">Услуги</a>
+                <a href="about.html">О гостинице</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+
+            <a href="booking.html" class="header-btn">Бронировать</a>
+
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- БАННЕР НОМЕРОВ -->
+        <section class="catalog-hero">
+            <div class="container catalog-hero-content">
+
+                <h1>Номера</h1>
+
+                <p>
+                    Выберите идеальный номер<br>
+
+                    для комфортного отдыха
+                </p>
+
+                <a href="#room-catalog" class="catalog-hero-btn">
+                    Выбрать номер →
+                </a>
+
+            </div>
+        </section>
+
+        <!-- КАТАЛОГ НОМЕРОВ -->
+        <section class="room-catalog" id="room-catalog">
+            <div class="container">
+
+                <!-- ФИЛЬТРЫ -->
+                <div class="catalog-controls">
+
+                    <div class="catalog-filters">
+                        <button class="filter-btn active" data-filter="all">
+                            Все
+                        </button>
+
+                        <button class="filter-btn" data-filter="standard">
+                            Стандарт
+                        </button>
+
+                        <button class="filter-btn" data-filter="comfort">
+                            Комфорт
+                        </button>
+
+                        <button class="filter-btn" data-filter="lux">
+                            Люкс
+                        </button>
+                    </div>
+
+                    <select class="price-select" id="price-sort">
+                        <option value="default">Цена: от и до</option>
+                        <option value="low">Сначала дешевле</option>
+                        <option value="high">Сначала дороже</option>
+                    </select>
+
+                </div>
+
+                <!-- КАРТОЧКИ -->
+                <div class="catalog-list" id="catalog-list">
+
+                    <article class="catalog-card"
+                             data-category="standard"
+                             data-price="5500">
+
+                        <img src="images/standart.jpg"
+                             alt="Стандартный номер">
+
+                        <div class="catalog-card-info">
+
+                            <div>
+                                <h2>Стандартный</h2>
+                                <p>От 5 500 ₽</p>
+                            </div>
+
+                            <a href="room.html" aria-label="Подробнее о стандартном номере">
+                                →
+                            </a>
+
+                        </div>
+                    </article>
+
+                    <article class="catalog-card"
+                             data-category="comfort"
+                             data-price="6500">
+
+                        <img src="images/comfort.jpg"
+                             alt="Номер Комфорт">
+
+                        <div class="catalog-card-info">
+
+                            <div>
+                                <h2>Комфорт</h2>
+                                <p>От 6 500 ₽</p>
+                            </div>
+
+                            <a href="room.html" aria-label="Подробнее о номере Комфорт">
+                                →
+                            </a>
+
+
+</div>
+                    </article>
+
+                    <article class="catalog-card"
+                             data-category="lux"
+                             data-price="9000">
+
+                        <img src="images/lux.PNG"
+                             alt="Номер Люкс">
+
+                        <div class="catalog-card-info">
+
+                            <div>
+                                <h2>Люкс</h2>
+                                <p>От 9 000 ₽</p>
+                            </div>
+
+                            <a href="room.html" aria-label="Подробнее о номере Люкс">
+                                →
+                            </a>
+
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- БАННЕР УФЫ -->
+        <section class="catalog-city">
+            <div class="catalog-city-content">
+
+                <h2>Почувствуйте<br>
+атмосферу Уфы</h2>
+
+                <a href="about.html">
+                    О гостинице →
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ФУТЕР -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <h2>UFA STAY</h2>
+                    <p>Комфорт. Удобство. Уфа.</p>
+
+                    <p>Мы в соцсетях</p>
+
+                    <div class="social-icons">
+                        <a href="#">
+                            <img src="images/vk.svg" alt="ВКонтакте">
+                        </a>
+
+                        <a href="#">
+                            <img src="images/telegram.svg" alt="Telegram">
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="footer-nav">
+                    <h3>Навигация</h3>
+                    <a href="index.html">Главная</a>
+                    <a href="rooms.html">Номера</a>
+                    <a href="services.html">Услуги</a>
+                    <a href="about.html">О гостинице</a>
+                </div>
+
+                <div class="footer-contacts">
+                    <h3>Контакты</h3>
+                    <p><img src="images/geo.svg" style="width: 20px;" alt="geoposition"> г. Уфа, ул. Ленина, 45</p>
+                    <p><img src="images/Phone1.svg" style="width: 20px;"  alt="phone">+7 (347) 123-45-67</p>
+                    <p><img src="images/Email1.svg" style="width: 20px;"  alt="email"> info@gmail.com</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 UFA STAY. Все права защищены.
+            </div>
+
+        </div>
+    </footer>
+
+      <!-- КНОПКА ЧАТА -->
+<button class="chatbot-button" id="chatToggle" aria-label="Чат">
+    <img src="images/text.svg" alt="Чат">
+</button>
+
+<!-- ОКНО ЧАТ-БОТА -->
+<div class="chatbot-window" id="chatWindow">
+    <div class="chatbot-header">
+        <div>
+            <h3>Помощник UFA STAY</h3>
+            <span class="chatbot-status">● Онлайн</span>
+        </div>
+        <div class="chatbot-controls">
+            <button type="button" id="chatMinimize" aria-label="Свернуть">–</button>
+            <button type="button" id="chatClose" aria-label="Закрыть">✕</button>
+        </div>
+    </div>
+
+    <div class="chatbot-body">
+        <div class="chatbot-message">
+            <strong>Здравствуйте!</strong>
+            <p>Я виртуальный помощник UFA STAY. Помогу подобрать номер, узнать об услугах и ответить на вопросы.</p>
+        </div>
+
+        <div class="chatbot-faq">
+            <p class="chatbot-faq-title">Часто спрашивают</p>
+            <button type="button" class="faq-btn">Как подобрать номер?</button>
+            <button type="button" class="faq-btn">Узнать об услугах</button>
+            <button type="button" class="faq-btn">Условия бронирования</button>
+        </div>
+    </div>
+
+    <form class="chatbot-footer" onsubmit="return false;">
+        <input type="text" placeholder="Написать...">
+        <button type="submit" aria-label="Отправить">→</button>
+    </form>
+</div>
+<script src="js/script.js"></script>
+
+</body>
+</html>
